@@ -1,5 +1,5 @@
 # app.py
-
+adding 2nd dev
 def main():pradhan
     print("Welcome to Python!")
     print("This is your first app.py script.")
@@ -16,4 +16,4 @@ def main():pradhan
 
 if __name__ == "__main__":
     main()
-git add.p
+git add.pd\
